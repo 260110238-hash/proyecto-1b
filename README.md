@@ -20,5 +20,7 @@ Documentar y desarrollar en Java las soluciones de los dos problemas asignados a
 - [Problema 2](problemas/problema-2/README.md)
 - [Presentación](presentacion/presentacion.pdf)
 
+
 ## Estado
-Estructura inicial. Completar los enunciados, programas, pruebas, datos de integrantes y enlaces antes de entregar.
+Acabado.
+
